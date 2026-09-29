@@ -1,9 +1,27 @@
 # 💫 About Me:
-# Hi there! I'm TETRISerrrr 👋<br><br>I'm a junior front-end developer from Ukraine 🇺🇦.  <br>I enjoy building beautiful, responsive websites and constantly learning new technologies.  <br>Right now, I'm improving my skills in JavaScript, and CSS.  <br>I'm open to collaboration and always excited to work on interesting projects!<br><br>Let's build something amazing together!<br>
+
+### Hi there! I'm TETRISerrrr 👋
+
+I'm an aspiring cybersecurity enthusiast currently learning
+the fundamentals of cybersecurity and ethical hacking.
+
+🐉 Exploring cybersecurity with Kali Linux.
+💻 Learning JavaScript, C, and Python.
+🔐 Interested in penetration testing, Linux, and network security.
+🛠️ Building projects and improving my programming skills.
+
+I'm always looking to learn something new, experiment with
+different technologies, and gain hands-on experience.
+
+**Learning, building, and breaking things (ethically).** 🚀
 
 
 # 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.vercel.app/api?username=TETRISerrrrr&theme=dark&hide_border=true&include_all_commits=false&count_private=true)<br/>
 ![](https://nirzak-streak-stats.vercel.app/?user=TETRISerrrrr&theme=dark&hide_border=true)<br/>
