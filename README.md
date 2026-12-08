@@ -30,10 +30,7 @@
 <p align="left">
   <img src="https://raw.githubusercontent.com/l0gicx/kali-flat-icons/main/N/nmap.svg" width="48" height="48" alt="Nmap"/>
   <img src="https://raw.githubusercontent.com/l0gicx/kali-flat-icons/main/M/metasploit.svg" width="48" height="48" alt="Metasploit"/>
-  <img src="https://raw.githubusercontent.com/l0gicx/kali-flat-icons/main/B/burpsuite.svg" width="48" height="48" alt="Burp Suite"/>
-  <img src="https://raw.githubusercontent.com/l0gicx/kali-flat-icons/main/Z/zap.svg" width="48" height="48" alt="OWASP ZAP"/>
   <img src="https://raw.githubusercontent.com/l0gicx/kali-flat-icons/main/F/ffuf.svg" width="48" height="48" alt="ffuf"/>
-  <img src="https://raw.githubusercontent.com/l0gicx/kali-flat-icons/main/N/nuclei.svg" width="48" height="48" alt="Nuclei"/>
   <img src="https://raw.githubusercontent.com/l0gicx/kali-flat-icons/main/S/sqlmap.svg" width="48" height="48" alt="SQLMap"/>
   <img src="https://raw.githubusercontent.com/l0gicx/kali-flat-icons/main/N/nikto.svg" width="48" height="48" alt="Nikto"/>
   <img src="https://raw.githubusercontent.com/l0gicx/kali-flat-icons/main/W/wapiti.svg" width="48" height="48" alt="Wapiti"/>
