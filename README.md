@@ -1,49 +1,79 @@
 # Hi there 👋
 
-### Cybersecurity Enthusiast | Security Researcher | Developer
+<table>
+<tr>
+<td width="35%" align="center" valign="center">
+<img src="https://www.kali.org/images/kali-dragon-icon.svg" width="220" alt="Kali Linux"/>
+<br/>
+<strong>Cybersecurity Enthusiast</strong>
+<br/>
+<sub>Security Researcher · Developer</sub>
+</td>
+<td width="65%" valign="center">
 
-I'm interested in web application security, penetration testing, vulnerability research and software development.
+## About me
 
 - ⚔️ Cybersecurity & Penetration Testing
+- ❤️ Web Application Security
 - 🐧 Debian Linux
 - 💻 Programming & Automation
-- 🔍 Web Application Security
-- 🚀 Building **HadeSec**
+- 🚀 Building HadeSec
+
+</td>
+</tr>
+</table>
 
 ---
 
 ## 🛡️ Cybersecurity Tools
 
-\<p>   \<img src="[https://img.shields.io/badge/Nmap-1679A7?style=for-the-badge&logo=nmap&logoColor=white](https://img.shields.io/badge/Nmap-1679A7?style=for-the-badge\&logo=nmap\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge\&logo=metasploit\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge\&logo=burpsuite\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/OWASP_ZAP-00549E?style=for-the-badge&logo=owasp&logoColor=white](https://img.shields.io/badge/OWASP_ZAP-00549E?style=for-the-badge\&logo=owasp\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/ffuf-333333?style=for-the-badge](https://img.shields.io/badge/ffuf-333333?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Nuclei-6E42C1?style=for-the-badge](https://img.shields.io/badge/Nuclei-6E42C1?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/SQLMap-CC0000?style=for-the-badge](https://img.shields.io/badge/SQLMap-CC0000?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Nikto-333333?style=for-the-badge](https://img.shields.io/badge/Nikto-333333?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Wapiti-167D9A?style=for-the-badge](https://img.shields.io/badge/Wapiti-167D9A?style=for-the-badge)"/> \</p>
+<p align="left">
+<img src="https://img.shields.io/badge/%20-%20-22272e?style=for-the-badge&logo=nmap&logoColor=white" height="42" alt="Nmap"/>
+<img src="https://img.shields.io/badge/%20-%20-22272e?style=for-the-badge&logo=metasploit&logoColor=white" height="42" alt="Metasploit"/>
+<img src="https://img.shields.io/badge/%20-%20-22272e?style=for-the-badge&logo=burpsuite&logoColor=white" height="42" alt="Burp Suite"/>
+<img src="https://img.shields.io/badge/%20-%20-22272e?style=for-the-badge&logo=owasp&logoColor=white" height="42" alt="OWASP ZAP"/>
+<img src="https://img.shields.io/badge/%20-%20-22272e?style=for-the-badge&logo=linux&logoColor=white" height="42" alt="ffuf"/>
+<img src="https://img.shields.io/badge/%20-%20-22272e?style=for-the-badge&logo=github&logoColor=white" height="42" alt="Nuclei"/>
+<img src="https://img.shields.io/badge/%20-%20-22272e?style=for-the-badge&logo=python&logoColor=white" height="42" alt="SQLMap"/>
+</p>
 
 ## 💻 Programming Languages
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=python,bash,c,js](https://skillicons.dev/icons?i=python,bash,c,js)"/> \</p>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=python,bash,c,js&theme=dark" />
+</p>
 
 ## ⚙️ Development & Technologies
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=postgresql,linux,debian,docker,git,github,vscode](https://skillicons.dev/icons?i=postgresql,linux,debian,docker,git,github,vscode)"/> \</p>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=debian,linux,postgresql,docker,git,github,vscode&theme=dark" />
+</p>
 
-## 🐧 My Environment
+## 🖥️ My Setup
 
 - **OS:** Debian GNU/Linux
+- **Terminal:** Bash
 - **Database:** PostgreSQL
 - **Backend:** Python
 - **Frontend:** JavaScript
-- **Shell:** Bash
-
-## 🚀 Projects
-
-### HadeSec
-
-Website security auditing and vulnerability monitoring platform.
-
-- Automated website security scanning
-- Vulnerability detection and analysis
-- Security reports and remediation tracking
-- Web application security monitoring
+- **Development:** C
 
 ---
 
-## 📫 Connect with me
+## 🚀 My Projects
 
+### HadeSec
+
+Website Security Auditing & Vulnerability Monitoring Platform.
+
+- Automated security scanning
+- Vulnerability detection and analysis
+- Security reports
+- Remediation tracking
+- Website security monitoring
+
+---
+
+<p align="center">
+<sub>Security Research · Web Application Security · Development</sub>
+</p>
