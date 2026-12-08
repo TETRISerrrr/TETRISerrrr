@@ -28,13 +28,15 @@
 ## 🛡️ Cybersecurity Tools
 
 <p align="left">
-<img src="https://img.shields.io/badge/%20-%20-22272e?style=for-the-badge&logo=nmap&logoColor=white" height="42" alt="Nmap"/>
-<img src="https://img.shields.io/badge/%20-%20-22272e?style=for-the-badge&logo=metasploit&logoColor=white" height="42" alt="Metasploit"/>
-<img src="https://img.shields.io/badge/%20-%20-22272e?style=for-the-badge&logo=burpsuite&logoColor=white" height="42" alt="Burp Suite"/>
-<img src="https://img.shields.io/badge/%20-%20-22272e?style=for-the-badge&logo=owasp&logoColor=white" height="42" alt="OWASP ZAP"/>
-<img src="https://img.shields.io/badge/%20-%20-22272e?style=for-the-badge&logo=linux&logoColor=white" height="42" alt="ffuf"/>
-<img src="https://img.shields.io/badge/%20-%20-22272e?style=for-the-badge&logo=github&logoColor=white" height="42" alt="Nuclei"/>
-<img src="https://img.shields.io/badge/%20-%20-22272e?style=for-the-badge&logo=python&logoColor=white" height="42" alt="SQLMap"/>
+  <img src="https://raw.githubusercontent.com/l0gicx/kali-flat-icons/main/N/nmap.svg" width="48" height="48" alt="Nmap"/>
+  <img src="https://raw.githubusercontent.com/l0gicx/kali-flat-icons/main/M/metasploit.svg" width="48" height="48" alt="Metasploit"/>
+  <img src="https://raw.githubusercontent.com/l0gicx/kali-flat-icons/main/B/burpsuite.svg" width="48" height="48" alt="Burp Suite"/>
+  <img src="https://raw.githubusercontent.com/l0gicx/kali-flat-icons/main/Z/zap.svg" width="48" height="48" alt="OWASP ZAP"/>
+  <img src="https://raw.githubusercontent.com/l0gicx/kali-flat-icons/main/F/ffuf.svg" width="48" height="48" alt="ffuf"/>
+  <img src="https://raw.githubusercontent.com/l0gicx/kali-flat-icons/main/N/nuclei.svg" width="48" height="48" alt="Nuclei"/>
+  <img src="https://raw.githubusercontent.com/l0gicx/kali-flat-icons/main/S/sqlmap.svg" width="48" height="48" alt="SQLMap"/>
+  <img src="https://raw.githubusercontent.com/l0gicx/kali-flat-icons/main/N/nikto.svg" width="48" height="48" alt="Nikto"/>
+  <img src="https://raw.githubusercontent.com/l0gicx/kali-flat-icons/main/W/wapiti.svg" width="48" height="48" alt="Wapiti"/>
 </p>
 
 ## 💻 Programming Languages
