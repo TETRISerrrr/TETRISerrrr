@@ -1,33 +1,49 @@
-# 💫 About Me:
+# Hi there 👋
 
-### Hi there! I'm TETRISerrrr 👋
+### Cybersecurity Enthusiast | Security Researcher | Developer
 
-I'm an aspiring cybersecurity enthusiast currently learning
-the fundamentals of cybersecurity and ethical hacking.
+I'm interested in web application security, penetration testing, vulnerability research and software development.
 
-🐉 Exploring cybersecurity with Kali Linux.
-💻 Learning JavaScript, C, and Python.
-🔐 Interested in penetration testing, Linux, and network security.
-🛠️ Building projects and improving my programming skills.
-
-I'm always looking to learn something new, experiment with
-different technologies, and gain hands-on experience.
-
-**Learning, building, and breaking things (ethically).** 🚀
-
-
-# 💻 Tech Stack:
-
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=TETRISerrrrr&theme=dark&hide_border=true&include_all_commits=false&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=TETRISerrrrr&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=TETRISerrrrr&theme=dark&hide_border=true&include_all_commits=false&count_private=true&layout=compact)
+- ⚔️ Cybersecurity & Penetration Testing
+- 🐧 Debian Linux
+- 💻 Programming & Automation
+- 🔍 Web Application Security
+- 🚀 Building **HadeSec**
 
 ---
-[![](https://visitcount.itsvg.in/api?id=TETRISerrrrr&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🛡️ Cybersecurity Tools
+
+\<p>   \<img src="[https://img.shields.io/badge/Nmap-1679A7?style=for-the-badge&logo=nmap&logoColor=white](https://img.shields.io/badge/Nmap-1679A7?style=for-the-badge\&logo=nmap\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge\&logo=metasploit\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge\&logo=burpsuite\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/OWASP_ZAP-00549E?style=for-the-badge&logo=owasp&logoColor=white](https://img.shields.io/badge/OWASP_ZAP-00549E?style=for-the-badge\&logo=owasp\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/ffuf-333333?style=for-the-badge](https://img.shields.io/badge/ffuf-333333?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Nuclei-6E42C1?style=for-the-badge](https://img.shields.io/badge/Nuclei-6E42C1?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/SQLMap-CC0000?style=for-the-badge](https://img.shields.io/badge/SQLMap-CC0000?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Nikto-333333?style=for-the-badge](https://img.shields.io/badge/Nikto-333333?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Wapiti-167D9A?style=for-the-badge](https://img.shields.io/badge/Wapiti-167D9A?style=for-the-badge)"/> \</p>
+
+## 💻 Programming Languages
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=python,bash,c,js](https://skillicons.dev/icons?i=python,bash,c,js)"/> \</p>
+
+## ⚙️ Development & Technologies
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=postgresql,linux,debian,docker,git,github,vscode](https://skillicons.dev/icons?i=postgresql,linux,debian,docker,git,github,vscode)"/> \</p>
+
+## 🐧 My Environment
+
+- **OS:** Debian GNU/Linux
+- **Database:** PostgreSQL
+- **Backend:** Python
+- **Frontend:** JavaScript
+- **Shell:** Bash
+
+## 🚀 Projects
+
+### HadeSec
+
+Website security auditing and vulnerability monitoring platform.
+
+- Automated website security scanning
+- Vulnerability detection and analysis
+- Security reports and remediation tracking
+- Web application security monitoring
+
+---
+
+## 📫 Connect with me
+
